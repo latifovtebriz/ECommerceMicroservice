@@ -1,3 +1,5 @@
+> **Note:** This project is a **demo version** of a microservices-based e-commerce application developed for a company product. The production version was designed and built by me as part of my work at a company. Due to copyright and confidentiality, the real code and data are not published; this repository is a simplified public demo that contains no proprietary company code.
+
 E-Commerce Microservices Project
 This project is's well-structured and professional.
 This project is a microservices- a microservices-based e-commerce platform built using .NET 8, Docker, and modern software development principles.
